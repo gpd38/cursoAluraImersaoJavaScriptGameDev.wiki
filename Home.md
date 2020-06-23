@@ -2,5 +2,6 @@
 # Home
 
 1. [História](historia)
+2. [Personagens](personagens)
 
 
