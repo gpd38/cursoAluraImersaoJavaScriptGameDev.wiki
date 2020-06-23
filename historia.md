@@ -21,6 +21,6 @@ A feiticeira então começa uma jornada perigosa para resgatar a filha do rei, p
 
 Ajude a feiticeira Hipsta a passar por todas as criaturas do bosque da perdição ...
 
+![Gotinha Malvada](https://github.com/gpd38/cursoAluraImersaoJavaScriptGameDev/blob/master/jogo/img/wiki-historia/gotinha.png)
 ![Gotinha Voadora](https://github.com/gpd38/cursoAluraImersaoJavaScriptGameDev/blob/master/jogo/img/wiki-historia/gotinha-voadora.png)
 ![Troll](https://github.com/gpd38/cursoAluraImersaoJavaScriptGameDev/blob/master/jogo/img/wiki-historia/troll.png)
-![Gotinha Malvada](https://github.com/gpd38/cursoAluraImersaoJavaScriptGameDev/blob/master/jogo/img/wiki-historia/gotinha.png)
